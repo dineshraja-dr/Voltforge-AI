@@ -1,0 +1,8 @@
+# Safety Policy and Engineering Limitations
+
+1. **Scope Limit**: Phase 1 supports three-phase low-voltage (≤ 1000 V AC) AC induction motor Direct-On-Line (DOL) starter panels only. Star-Delta, Soft-Starter, VFD, single-phase, and medium-voltage panels are out of scope.
+2. **No Fabricated Compliance**: Unknown parameters (e.g., missing site prospective fault current `kA`, missing motor nameplate FLC) yield `UNKNOWN` or `NOT_VERIFIED`, never `PASS`.
+3. **No Fabricated Coordination / SCCR**: IEC 60947-4-1 Type 1/Type 2 coordination and UL 508A Supplement SB SCCR require verified manufacturer combination test tables.
+4. **Illustrative Catalog Entries**: Any illustrative placeholder item is explicitly labeled `ILLUSTRATIVE - NOT MANUFACTURER CERTIFIED` and must be replaced with verified datasheets prior to procurement.
+5. **Preliminary Drawings Only**: The DOL power/control SVG is a hypothetical connected-logic demonstration generated from a typed connectivity model. The editor currently supports component placement and rotation, not wire creation/editing or a complete ECAD workflow. It has generic unverified terminal labels and no verified part ratings, source voltage, or coordination evidence. The same generic symbol primitives are used under IEC and UL project-track labels; this is not an IEC/UL symbol-profile or compliance determination. The physical panel arrangement is conceptual. None of these outputs is a certified fabrication or wiring drawing.
+6. **Mandatory Physical Verification & Human Approval**: Software checks cannot replace physical dielectric withstand, PE continuity, torque checks, thermal verification, or sign-off by a qualified electrical engineer.

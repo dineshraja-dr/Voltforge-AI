@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@container schematicEditor (min-width: 448px) {
+  .schematic-editor-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .schematic-library {
+    height: 620px;
+  }
+
+  .schematic-properties {
+    grid-column: span 2;
+  }
+}
+
+@container schematicEditor (min-width: 960px) {
+  .schematic-editor-layout {
+    grid-template-columns: 250px minmax(0, 1fr) 230px;
+  }
+
+  .schematic-properties {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
